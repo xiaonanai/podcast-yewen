@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>子夜听声｜都市奇谈与中式民俗悬疑</title>
+    <link>https://xiaonanai.github.io/podcast-yewen</link>
+    <language>zh-cn</language>
+    <description>《子夜听声》是一档聚焦都市奇谈、中式民俗悬疑与深夜听友实录的电影级声音节目。周一【都市口述实录】、周三【中式民俗奇谈】、周五【双人深夜漫谈】。声明：本节目所有故事均为虚构悬疑创作与听友化名投稿，仅供睡前娱乐与人文探讨，请勿迷信。</description>
+    <atom:link href="https://xiaonanai.github.io/podcast-yewen/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>子夜听声电台</itunes:author>
+    <itunes:subtitle>夜深了，别回头，只听声音。</itunes:subtitle>
+    <itunes:summary>《子夜听声》是一档聚焦都市奇谈、中式民俗悬疑与深夜听友实录的电影级声音节目。周一【都市口述实录】、周三【中式民俗奇谈】、周五【双人深夜漫谈】。声明：本节目所有故事均为虚构悬疑创作与听友化名投稿，仅供睡前娱乐与人文探讨，请勿迷信。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>子夜听声电台</itunes:name>
+      <itunes:email>podcast@midnightwhispers.example</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://xiaonanai.github.io/podcast-yewen/cover.jpg" />
+    <itunes:category text="Fiction">
+      <itunes:category text="Drama" />
+    </itunes:category>
+    <item>
+      <title>EP03｜双人深夜漫谈：合租房床底下的定时闹钟</title>
+      <description>EP03｜双人深夜漫谈：合租房床底下的定时闹钟。建议佩戴耳机在安静环境收听。本故事为虚构悬疑创作，仅供娱乐与人文探讨。</description>
+      <guid isPermaLink="false">midnight-whispers-ep03</guid>
+      <pubDate>Sun, 29 Nov 2026 11:13:49 +0000</pubDate>
+      <enclosure url="https://xiaonanai.github.io/podcast-yewen/EP03.mp3" length="5504566" type="audio/mpeg" />
+      <itunes:duration>03:49</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>EP02｜中式民俗奇谈：老宅门后的第七双鞋</title>
+      <description>EP02｜中式民俗奇谈：老宅门后的第七双鞋。建议佩戴耳机在安静环境收听。本故事为虚构悬疑创作，仅供娱乐与人文探讨。</description>
+      <guid isPermaLink="false">midnight-whispers-ep02</guid>
+      <pubDate>Sun, 29 Nov 2026 11:11:37 +0000</pubDate>
+      <enclosure url="https://xiaonanai.github.io/podcast-yewen/EP02.mp3" length="5050035" type="audio/mpeg" />
+      <itunes:duration>03:30</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>EP01｜子夜听声：凌晨三点的尾号404</title>
+      <description>EP01｜子夜听声：凌晨三点的尾号404。建议佩戴耳机在安静环境收听。本故事为虚构悬疑创作，仅供娱乐与人文探讨。</description>
+      <guid isPermaLink="false">midnight-whispers-ep01</guid>
+      <pubDate>Sun, 29 Nov 2026 11:52:11 +0000</pubDate>
+      <enclosure url="https://xiaonanai.github.io/podcast-yewen/EP01.mp3" length="7241813" type="audio/mpeg" />
+      <itunes:duration>05:02</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
